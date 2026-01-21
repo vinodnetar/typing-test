@@ -1,0 +1,157 @@
+:root {
+    --bg: #f2f2f2;
+    --card: #ffffff;
+    --text: #000;
+    --border: #ccc;
+    --header: #2c6fb7;
+    --btn-primary: #2c6fb7;
+    --btn-success: #1a9b2a;
+    --correct: #cceeff;
+    --wrong: #ffb3b3;
+}
+
+body.dark {
+    --bg: #121212;
+    --card: #1e1e1e;
+    --text: #eaeaea;
+    --border: #333;
+    --header: #1f4f85;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* HEADER */
+.exam-header {
+    background: var(--header);
+    color: #fff;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.exam-header .left {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+/* EXAM */
+.exam-screen {
+    padding: 15px;
+}
+
+.exam-screen.half {
+    width: 50%;
+}
+
+.exam-text {
+    background: var(--card);
+    padding: 15px;
+    height: 220px;
+    overflow-y: auto;
+    border: 1px solid var(--border);
+    line-height: 1.6;
+}
+
+textarea {
+    width: 100%;
+    height: 180px;
+    margin-top: 10px;
+    padding: 12px;
+    font-size: 16px;
+    background: var(--card);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+/* BUTTONS */
+.submit-area {
+    text-align: right;
+    margin-top: 12px;
+}
+
+button {
+    padding: 10px 22px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+#submitBtn {
+    background: var(--btn-primary);
+    color: #fff;
+}
+
+.result-screen button {
+    background: var(--btn-success);
+    color: #fff;
+}
+
+/* RESULT */
+.result-screen {
+    display: none;
+    padding: 20px;
+}
+
+.status {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.qualified { color: #1a9b2a; }
+.fail { color: #d62828; }
+
+/* TABLES */
+.stats,
+.qualify-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 15px;
+    background: var(--card);
+}
+
+.stats td,
+.qualify-table td,
+.qualify-table th {
+    border: 1px solid var(--border);
+    padding: 8px;
+    text-align: center;
+}
+
+.qualify-table th {
+    background: #333;
+    color: #fff;
+}
+
+.result-pass {
+    background: #c7f5c7;
+    font-weight: bold;
+}
+
+.result-fail {
+    background: #ff4d4d;
+    color: #fff;
+    font-weight: bold;
+}
+
+/* PARAGRAPHS */
+.para {
+    background: var(--card);
+    padding: 12px;
+    border: 1px solid var(--border);
+    white-space: pre-wrap;
+}
+
+.correct { background: var(--correct); }
+.wrong { background: var(--wrong); }

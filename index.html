@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SSC Typing Test - TypeWith Vinod</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="exam-header">
+    <div class="left">
+        <span class="logo">TypeWith Vinod</span>
+
+        <select id="examType">
+            <option value="CHSL">CHSL</option>
+            <option value="CGL">CGL</option>
+            <option value="STENO">STENO</option>
+            <option value="CUSTOM">CUSTOM</option>
+        </select>
+
+        <button id="toggleScreenBtn">Half Screen</button>
+        <button id="fullScreenBtn">Full Screen</button>
+        <button id="themeBtn">🌙 Dark</button>
+    </div>
+
+    <div class="right">
+        Time Remaining: <span id="examTimer">15:00</span>
+    </div>
+</div>
+
+<div id="examScreen" class="exam-screen">
+    <div id="examText" class="exam-text"></div>
+
+    <textarea
+        id="examInput"
+        placeholder="Start typing to begin the test..."
+        spellcheck="false"
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="off"
+    ></textarea>
+
+    <div class="submit-area">
+        <button id="submitBtn">Submit Test</button>
+    </div>
+</div>
+
+<div id="resultScreen" class="result-screen">
+
+    <h1>Typing Test Result</h1>
+    <h3 id="examLabel"></h3>
+
+    <table class="qualify-table">
+        <tr>
+            <th rowspan="2"></th>
+            <th colspan="3">NON-CPT + NON-DEST</th>
+            <th colspan="2">CPT + DEST</th>
+        </tr>
+        <tr>
+            <th>UR</th>
+            <th>OBC/EWS</th>
+            <th>Others</th>
+            <th>UR</th>
+            <th>Others</th>
+        </tr>
+        <tr>
+            <td>Allowed %</td>
+            <td>20%</td>
+            <td>25%</td>
+            <td>30%</td>
+            <td>5%</td>
+            <td>7%</td>
+        </tr>
+        <tr id="resultRow">
+            <td>Your Result</td>
+            <td></td><td></td><td></td><td></td><td></td>
+        </tr>
+    </table>
+
+    <div id="finalStatus" class="status"></div>
+
+    <table class="stats">
+        <tr><td>Gross Speed (GWPM)</td><td id="gross"></td></tr>
+        <tr><td>Net Speed (NWPM)</td><td id="net"></td></tr>
+        <tr><td><strong>Error %</strong></td><td id="errorPercent"></td></tr>
+
+        <tr><td>Given Keystrokes</td><td id="givenChars"></td></tr>
+        <tr><td>Typed Keystrokes</td><td id="typedChars"></td></tr>
+
+        <tr><td><strong>Omission Words</strong></td><td id="omissions"></td></tr>
+
+        <tr><td>Full Mistakes</td><td id="fullMistakes"></td></tr>
+        <tr><td>Half Mistakes</td><td id="halfMistakes"></td></tr>
+        <tr><td>Total Error Units</td><td id="errors"></td></tr>
+
+        <tr><td>Time Taken (Minutes)</td><td id="timeUsed"></td></tr>
+    </table>
+
+    <h3>Your Typed Paragraph</h3>
+    <div id="typedPara" class="para"></div>
+
+    <h3>Original Paragraph</h3>
+    <div id="originalPara" class="para"></div>
+
+    <button onclick="location.reload()">Restart Exam</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
